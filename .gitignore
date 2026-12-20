@@ -1,0 +1,32 @@
+# Unity가 생성하는 캐시와 로컬 설정
+/Step/[Ll]ibrary/
+/Step/[Tt]emp/
+/Step/[Oo]bj/
+/Step/[Ll]ogs/
+/Step/[Uu]ser[Ss]ettings/
+/Step/[Mm]emoryCaptures/
+/Step/[Rr]ecordings/
+
+# Unity 빌드 출력
+/Step/[Bb]uild/
+/Step/[Bb]uilds/
+/[Bb]uild/
+/[Bb]uilds/
+
+# IDE 설정과 Unity가 생성하는 솔루션 파일
+/.idea/
+/.vs/
+/.vscode/
+/Step/.idea/
+/Step/.vs/
+/Step/.vscode/
+/Step/*.csproj
+/Step/*.sln
+/Step/*.slnx
+/Step/*.user
+/Step/*.suo
+
+# 운영체제 메타데이터
+.DS_Store
+Thumbs.db
+Desktop.ini
